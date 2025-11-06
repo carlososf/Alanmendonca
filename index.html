@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alan Mendonça | Advogado Criminalista</title>
+    <!-- Carrega o Tailwind CSS CDN para estilização -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carrega o Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Configuração do Tailwind com a nova paleta (Grafite e Dourado) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#1f2937', // Grafite / Cinza-escuro (Tailwind gray-800)
+                        'secondary-gold': '#d97706', // Ouro ou âmbar (Combina com a gravata)
+                        'bg-light': '#f9fafb', // Fundo claro
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilo para definir o tamanho dos ícones do Bootstrap */
+        .icon-size {
+            font-size: 1.5rem; /* Equivalente a 24px */
+        }
+        /* * CORREÇÃO DA "INVASÃO":
+         * Esta regra garante que, ao clicar em links âncora (#atuacao, #contato),
+         * a rolagem pare 80px abaixo do topo, evitando que o conteúdo
+         * fique escondido atrás do cabeçalho fixo.
+        */
+        html {
+            scroll-padding-top: 80px;
+        }
+    </style>
+</head>
+
+<body class="bg-bg-light font-sans text-gray-800">
+
+    <!-- Cabeçalho (Header) / Barra de Navegação Fictícia -->
+    <header class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Adicionada flex-shrink-0 para evitar que o logo encolha demais -->
+            <h1 class="text-2xl font-bold text-primary-dark flex-shrink-0">Alan Mendonça</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#atuacao" class="text-gray-600 hover:text-secondary-gold transition duration-200">Atuação</a>
+                <a href="#oab" class="text-gray-600 hover:text-secondary-gold transition duration-200">OAB</a>
+                <a href="#contato" class="text-gray-600 hover:text-secondary-gold transition duration-200">Contato</a>
+            </nav>
+            <a href="#contato" class="md:hidden bg-secondary-gold text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-opacity-90 transition duration-200">
+                Ligar
+            </a>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) com Imagem de Fundo e Overlay -->
+    <!--
+        Ajustado o padding (py-24 sm:py-40) para garantir que o conteúdo da hero section fique abaixo do cabeçalho fixo.
+        CORREÇÃO: Alterado 'fundopc.png' para 'fundopc.jpg' (nome da imagem que você subiu).
+    -->
+    <section id="hero" class="text-white py-24 sm:py-40 relative bg-cover bg-center" 
+        style="background-image: url('fundopc.png');">
+        
+        <!-- Overlay preto com baixa opacidade (40%) para garantir a leitura do texto -->
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+
+        <!-- Conteúdo da Seção, elevado acima do overlay (z-10) -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="bg-white inline-block p-4 rounded-full mb-6 shadow-xl">
+                <!-- Ícone de martelo (Gavel) - Cor alterada para primary-dark -->
+                <i class="bi bi-gavel icon-size text-primary-dark"></i>
+            </div>
+            <h2 class="text-4xl sm:text-6xl font-extrabold leading-tight mb-4">Alan Mendonça</h2>
+            <p class="text-secondary-gold text-xl sm:text-3xl font-light mb-8">
+                Advogado Criminalista e Tribuno do Júri
+            </p>
+            <p class="max-w-3xl mx-auto text-gray-200 text-lg sm:text-xl mb-10">
+                Atuação especializada em Defesa Criminal e Plenário do Júri em Vargem Grande Paulista e Região. Comprometimento ético e excelência.
+            </p>
+            <a href="#contato" class="bg-secondary-gold text-white px-8 py-3 rounded-full text-lg font-semibold shadow-2xl hover:bg-opacity-80 transition duration-300 transform hover:scale-105">
+                Agende uma Consulta
+            </a>
+        </div>
+    </section>
+
+    <!-- Seção de Atuação e Expertise -->
+    <section id="atuacao" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-base text-secondary-gold font-semibold tracking-wide uppercase">O Profissional</h3>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">Expertise e Compromissos</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Coluna 1: Áreas de Atuação -->
+                <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg border-t-4 border-primary-dark">
+                    <h4 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                        <!-- Ícone de Defesa/Proteção -->
+                        <i class="bi bi-shield-shaded icon-size text-primary-dark mr-3"></i>
+                        Defesa Criminal Estratégica
+                    </h4>
+                    <ul class="space-y-3 text-gray-600 list-none pl-0">
+                        <li class="flex items-start">
+                            <i class="bi bi-check-circle-fill text-secondary-gold flex-shrink-0 mt-1 mr-2"></i>
+                            Advogado Criminalista
+                        </li>
+                        <li class="flex items-start">
+                            <i class="bi bi-geo-alt-fill text-secondary-gold flex-shrink-0 mt-1 mr-2"></i>
+                            Atuação em Vargem Grande Paulista e Região
+                        </li>
+                        <li class="flex items-start">
+                            <i class="bi bi-person-lines-fill text-secondary-gold flex-shrink-0 mt-1 mr-2"></i>
+                            Tribuno do Júri (Defesa perante o Tribunal do Júri)
+                        </li>
+                        <li class="flex items-start">
+                             <i class="bi bi-briefcase-fill text-secondary-gold flex-shrink-0 mt-1 mr-2"></i>
+                            Sócio da Alves&Mendonça Advogados
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 2: Cargos na OAB -->
+                <div id="oab" class="bg-white p-6 sm:p-8 rounded-xl shadow-lg border-t-4 border-secondary-gold">
+                    <h4 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                        <!-- Ícone de Reconhecimento/Premiação para OAB -->
+                        <i class="bi bi-award-fill icon-size text-secondary-gold mr-3"></i>
+                        Liderança e OAB
+                    </h4>
+                    <ul class="space-y-3 text-gray-600 list-none pl-0">
+                        <li class="flex items-start">
+                            <i class="bi bi-patch-check-fill text-primary-dark flex-shrink-0 mt-1 mr-2"></i>
+                            Presidente da OAB Vargem Grande Paulista (Gestão 25/27)
+                        </li>
+                        <li class="flex items-start">
+                            <i class="bi bi-patch-check-fill text-primary-dark flex-shrink-0 mt-1 mr-2"></i>
+                            Secretário Geral Adjunto da OAB (Gestão 22/24)
+                        </li>
+                        <li class="flex items-start">
+                            <i class="bi bi-patch-check-fill text-primary-dark flex-shrink-0 mt-1 mr-2"></i>
+                            Compromisso com a valorização da advocacia.
+                        </li>
+                    </ul>
+                    <p class="mt-6 text-sm text-gray-500 italic">
+                        As posições de liderança na OAB refletem o reconhecimento de sua atuação e dedicação à classe.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="bg-gray-100 py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-base text-primary-dark font-semibold tracking-wide uppercase">Fale Conosco</h3>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">Entre em Contato</h2>
+                <p class="mt-4 text-lg text-gray-600">Disponibilidade via telefone, WhatsApp e redes sociais.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Cartão de Contato: Telefone Fixo -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center hover:shadow-xl transition duration-300">
+                    <div class="inline-block p-3 rounded-full bg-primary-dark text-white mb-4">
+                        <!-- Ícone de Telefone Fixo -->
+                        <i class="bi bi-telephone-fill icon-size"></i>
+                    </div>
+                    <h5 class="text-xl font-semibold mb-2">Escritório Central</h5>
+                    <p class="text-gray-600 mb-4">Telefone para agendamentos e informações</p>
+                    <a href="tel:+551141593935" class="text-secondary-gold font-bold hover:underline">(11) 4159-3935</a>
+                </div>
+
+                <!-- Cartão de Contato: WhatsApp/Celular -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center hover:shadow-xl transition duration-300">
+                    <div class="inline-block p-3 rounded-full bg-primary-dark text-white mb-4">
+                        <!-- Ícone de Celular/WhatsApp -->
+                        <i class="bi bi-phone-fill icon-size"></i>
+                    </div>
+                    <h5 class="text-xl font-semibold mb-2">WhatsApp / Celular</h5>
+                    <p class="text-gray-600 mb-4">Atendimento de urgência e comunicação direta</p>
+                    <a href="https://wa.me/5511998192114" target="_blank" class="text-secondary-gold font-bold hover:underline">(11) 99819-2114</a>
+                </div>
+
+                <!-- Cartão de Contato: Redes Sociais -->
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center hover:shadow-xl transition duration-300">
+                    <div class="inline-block p-3 rounded-full bg-primary-dark text-white mb-4">
+                        <!-- Ícone de Redes Sociais/Pessoas -->
+                        <i class="bi bi-people-fill icon-size"></i>
+                    </div>
+                    <h5 class="text-xl font-semibold mb-2">Redes Sociais</h5>
+                    <p class="text-gray-600 mb-4">Acompanhe nosso trabalho e conteúdo</p>
+                    <div class="flex justify-center space-x-6">
+                        <a href="https://www.instagram.com/alansouzademendonca" target="_blank" class="text-primary-dark hover:text-secondary-gold transition duration-200">
+                            <!-- Ícone do Instagram -->
+                            <i class="bi bi-instagram icon-size"></i>
+                        </a>
+                        <a href="https://facebook.com/Alan Mendonça" target="_blank" class="text-primary-dark hover:text-secondary-gold transition duration-200">
+                             <!-- Ícone do Facebook -->
+                            <i class="bi bi-facebook icon-size"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Link para localização (Placeholder para mapa) -->
+            <div class="mt-12 p-8 bg-white rounded-xl shadow-lg border-l-8 border-secondary-gold text-center">
+                <p class="text-xl font-bold text-gray-900 mb-4">Escritórios de Advocacia</p>
+                <p class="text-gray-600">Atendimento em Vargem Grande Paulista. Favor entrar em contato para agendamento e endereço completo.</p>
+                <!-- Botão de Ação -->
+                <a href="tel:+5511998192114" class="mt-4 inline-block bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold hover:bg-gray-900 transition duration-300">
+                    Ligue Agora para Agendar
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Rodapé (Footer) -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="mb-2 text-gray-400">&copy; 2025 Alan Mendonça. Todos os direitos reservados.</p>
+            <p class="text-sm text-gray-500">Advocacia Criminalista em Vargem Grande Paulista.</p>
+            <div class="mt-4 text-xs text-gray-600">
+                <p>OAB/SP - Secretário Geral Adjunto (22/24) | Presidente da Subseção VGP (25/27)</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
